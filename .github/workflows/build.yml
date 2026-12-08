@@ -22,7 +22,7 @@ jobs:
       - name: Install Inno Setup & Build .EXE Installer
         run: |
           choco install innosetup -y
-          "C:\Program Files (x86)\Inno Setup 6\ISCC.exe" installer_win64.iss
+          & "C:\Program Files (x86)\Inno Setup 6\ISCC.exe" installer_win64.iss
 
       - name: Upload Windows .EXE Installer Artifact
         uses: actions/upload-artifact@v4
