@@ -1,0 +1,12 @@
+====================================================================
+API 2500-X LILAC PRO v3.1 - GENERADOR DE INSTALADOR .EXE
+====================================================================
+
+NOVEDADES INCLUIDAS EN ESTA VERSION (v3.1 / Kit v8):
+- 5 temas de color (Lilac Pro, Classic 2500, Emerald, Warm Vintage, Stealth Neon).
+- Redimensionado libre desde la esquina inferior derecha con proporcion bloqueada.
+- Botones UNDO y REDO visibles en cabecera + atajos Ctrl+Z / Ctrl+Y.
+- Antialiasing polifasico real juce::dsp::Oversampling (Off, 2x, 4x, 8x).
+- Vumetro analogico con LED COMP/IDLE, aguja balistica, Peak Hold y barras LED IN/GR/OUT.
+- Control HOLD (0-20 ms), EXT SC (Sidechain externo), Headroom (-18/-14/-10 dBFS) y Trafo de salida.
+- Guardado y borrado de presets de usuario (.xml) + 26 presets de fabrica categorizados.
