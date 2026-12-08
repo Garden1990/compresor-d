@@ -1,1 +1,0 @@
-# compresor-d
